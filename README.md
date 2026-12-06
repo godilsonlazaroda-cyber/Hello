@@ -1,2 +1,0 @@
-# Hello
-Trabalho de TLP
